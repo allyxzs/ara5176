@@ -1,0 +1,33 @@
+{
+ "n": 5176,
+ "name": "Pixel Art in Games Organizer",
+ "function": "pixel art in games organizer with cards, collections, records and shared responsibilities",
+ "palette": "#70d6ff",
+ "layout": "pixel",
+ "port": 51760,
+ "defaults": [
+  26.0,
+  6.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  19.5,
+  3.25,
+  18.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (pixel art sprites)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 30 h16 v16 H34 Z M66 30 h16 v16 H66 Z M50 46 h16 v16 H50 Z M34 62 h16 v16 H34 Z M66 62 h16 v16 H66 Z M50 78 h16 v16 H50 Z\" fill=\"#70d6ff\"/><path d=\"M26 22 h68 v76 H26 Z\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"5\"/></svg>"
+}
